@@ -1,0 +1,3 @@
+[submodule "docx/llm-checker"]
+	path = docx/llm-checker
+	url = https://github.com/Pavelevich/llm-checker
